@@ -1,10 +1,36 @@
 {
-  "updated_at": "2026-12-02T11:11:17.705466+00:00",
+  "updated_at": "2026-12-03T13:32:12.020957+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
+    {
+      "title": "BAREILLY",
+      "guid": "74727299bd65096c778878b64b9d6096",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-03T05:28:32+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 03 Dec 2026 05:28:32",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-03T05:30:00+5:30",
+      "expires": "2026-12-03T08:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "ERNAKULAM",
+      "guid": "b80824c5de3bb47ecb34e6b8eaa1a84d",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-02T19:31:14+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 02 Dec 2026 19:31:14",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-02T19:30:00+5:30",
+      "expires": "2026-12-02T22:30:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,\nModerate Thunderstorms with maximum surface wind speed between 41 - 61 kmph (In gusts) ,",
+      "category": "NOWCAST"
+    },
     {
       "title": "AMRITSAR",
       "guid": "9902638c916cd458172c43e1e5d678d4",
@@ -898,7 +924,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -911,7 +937,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -924,7 +950,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -937,7 +963,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -950,7 +976,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -1269,32 +1295,6 @@
     {
       "title": "CUTTACK",
       "guid": "c74e3b8c79ad4d829602d2b9564aedc7",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "DHENKANAL",
-      "guid": "62fc8c27222ecd4bee5a6d5f71e61158",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "JAGATSINGHPUR",
-      "guid": "d5a733d1549128226fdea0660ee51428",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-11-20T16:02:27+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -1308,6 +1308,32 @@
   ],
   "warning": [
     {
+      "title": "BAREILLY",
+      "guid": "74727299bd65096c778878b64b9d6096",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-03T05:28:32+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 03 Dec 2026 05:28:32",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-03T05:30:00+5:30",
+      "expires": "2026-12-03T08:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "ERNAKULAM",
+      "guid": "b80824c5de3bb47ecb34e6b8eaa1a84d",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-02T19:31:14+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 02 Dec 2026 19:31:14",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-02T19:30:00+5:30",
+      "expires": "2026-12-02T22:30:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,\nModerate Thunderstorms with maximum surface wind speed between 41 - 61 kmph (In gusts) ,",
+      "category": "NOWCAST"
+    },
+    {
       "title": "AMRITSAR",
       "guid": "9902638c916cd458172c43e1e5d678d4",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -2200,7 +2226,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -2213,7 +2239,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -2226,7 +2252,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -2239,7 +2265,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -2252,7 +2278,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -2571,32 +2597,6 @@
     {
       "title": "CUTTACK",
       "guid": "c74e3b8c79ad4d829602d2b9564aedc7",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "DHENKANAL",
-      "guid": "62fc8c27222ecd4bee5a6d5f71e61158",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "JAGATSINGHPUR",
-      "guid": "d5a733d1549128226fdea0660ee51428",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-11-20T16:02:27+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -2610,6 +2610,32 @@
   ],
   "rss": [
     {
+      "title": "BAREILLY",
+      "guid": "74727299bd65096c778878b64b9d6096",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-03T05:28:32+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 03 Dec 2026 05:28:32",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-03T05:30:00+5:30",
+      "expires": "2026-12-03T08:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "ERNAKULAM",
+      "guid": "b80824c5de3bb47ecb34e6b8eaa1a84d",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-02T19:31:14+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 02 Dec 2026 19:31:14",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-02T19:30:00+5:30",
+      "expires": "2026-12-02T22:30:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,\nModerate Thunderstorms with maximum surface wind speed between 41 - 61 kmph (In gusts) ,",
+      "category": "NOWCAST"
+    },
+    {
       "title": "AMRITSAR",
       "guid": "9902638c916cd458172c43e1e5d678d4",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -3502,7 +3528,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -3515,7 +3541,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -3528,7 +3554,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -3541,7 +3567,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -3554,7 +3580,7 @@
       "pubdate": "Sat, 21 Nov 2026 16:05:56",
       "sendername": "nowcastnwfc@gmail.com",
       "onset": "2026-11-21T16:00:00+5:30",
-      "expires": "2026-11-21T11:11:23+5:30",
+      "expires": "2026-11-21T13:32:17+5:30",
       "description": "Moderate rain: 5-15 mm/hr ,",
       "category": "NOWCAST"
     },
@@ -3873,32 +3899,6 @@
     {
       "title": "CUTTACK",
       "guid": "c74e3b8c79ad4d829602d2b9564aedc7",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "DHENKANAL",
-      "guid": "62fc8c27222ecd4bee5a6d5f71e61158",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-11-20T16:02:27+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 20 Nov 2026 16:02:27",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-11-20T16:00:00+5:30",
-      "expires": "2026-11-20T19:00:00+5:30",
-      "description": "Moderate rain: 5-15 mm/hr ,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "JAGATSINGHPUR",
-      "guid": "d5a733d1549128226fdea0660ee51428",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-11-20T16:02:27+5:30",
       "sender": "nowcastnwfc@gmail.com",
