@@ -1,10 +1,36 @@
 {
-  "updated_at": "2026-12-06T03:59:09.858491+00:00",
+  "updated_at": "2026-12-06T13:16:11.455196+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
+    {
+      "title": "SHOPIAN",
+      "guid": "7d4a258221ec127de6630d01911d951b",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:25:02+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:25:02",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "BARAMULLA",
+      "guid": "84e00212a04fb40046dbb8d285b3f779",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:02:19+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:02:19",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate snow: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
     {
       "title": "ANANTNAG",
       "guid": "e7b5b30aa9c64b08e0380784e6ffe67f",
@@ -1247,32 +1273,6 @@
     {
       "title": "BATHINDA",
       "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FARIDKOT",
-      "guid": "7ac9c279ca1b1317c689171b7671a944",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FIROZPUR",
-      "guid": "57e73c4e2bc396f7339c3e8ff6180560",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-04T08:54:28+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -1286,6 +1286,32 @@
   ],
   "warning": [
     {
+      "title": "SHOPIAN",
+      "guid": "7d4a258221ec127de6630d01911d951b",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:25:02+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:25:02",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "BARAMULLA",
+      "guid": "84e00212a04fb40046dbb8d285b3f779",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:02:19+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:02:19",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate snow: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
+    {
       "title": "ANANTNAG",
       "guid": "e7b5b30aa9c64b08e0380784e6ffe67f",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -2527,32 +2553,6 @@
     {
       "title": "BATHINDA",
       "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FARIDKOT",
-      "guid": "7ac9c279ca1b1317c689171b7671a944",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FIROZPUR",
-      "guid": "57e73c4e2bc396f7339c3e8ff6180560",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-04T08:54:28+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -2566,6 +2566,32 @@
   ],
   "rss": [
     {
+      "title": "SHOPIAN",
+      "guid": "7d4a258221ec127de6630d01911d951b",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:25:02+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:25:02",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate rain: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "BARAMULLA",
+      "guid": "84e00212a04fb40046dbb8d285b3f779",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-06T17:02:19+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Sun, 06 Dec 2026 17:02:19",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-06T17:00:00+5:30",
+      "expires": "2026-12-06T20:00:00+5:30",
+      "description": "Moderate snow: 5-15 mm/hr ,",
+      "category": "NOWCAST"
+    },
+    {
       "title": "ANANTNAG",
       "guid": "e7b5b30aa9c64b08e0380784e6ffe67f",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -3807,32 +3833,6 @@
     {
       "title": "BATHINDA",
       "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FARIDKOT",
-      "guid": "7ac9c279ca1b1317c689171b7671a944",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "FIROZPUR",
-      "guid": "57e73c4e2bc396f7339c3e8ff6180560",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-04T08:54:28+5:30",
       "sender": "nowcastnwfc@gmail.com",
