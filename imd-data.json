@@ -1,11 +1,24 @@
 {
-  "updated_at": "2026-12-09T00:46:31.891672+00:00",
+  "updated_at": "2026-12-09T12:32:41.762636+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
     {
+      "title": "KUSHINAGAR",
+      "guid": "af354bbca8b57f33a6d27726b6e44f61",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-09T08:45:23+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 09 Dec 2026 08:45:23",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-09T08:30:00+5:30",
+      "expires": "2026-12-09T11:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
       "title": "SHOPIAN",
       "guid": "7d4a258221ec127de6630d01911d951b",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -1268,24 +1281,24 @@
       "onset": "2026-12-04T11:28:00+5:30",
       "expires": "2026-12-04T14:28:00+5:30",
       "description": ",\n,\nDense to Very dense Fog at isolated places",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BATHINDA",
-      "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
       "category": "NOWCAST"
     }
   ],
   "warning": [
     {
+      "title": "KUSHINAGAR",
+      "guid": "af354bbca8b57f33a6d27726b6e44f61",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-09T08:45:23+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 09 Dec 2026 08:45:23",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-09T08:30:00+5:30",
+      "expires": "2026-12-09T11:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
       "title": "SHOPIAN",
       "guid": "7d4a258221ec127de6630d01911d951b",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -2548,24 +2561,24 @@
       "onset": "2026-12-04T11:28:00+5:30",
       "expires": "2026-12-04T14:28:00+5:30",
       "description": ",\n,\nDense to Very dense Fog at isolated places",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BATHINDA",
-      "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
       "category": "NOWCAST"
     }
   ],
   "rss": [
     {
+      "title": "KUSHINAGAR",
+      "guid": "af354bbca8b57f33a6d27726b6e44f61",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-09T08:45:23+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Wed, 09 Dec 2026 08:45:23",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-09T08:30:00+5:30",
+      "expires": "2026-12-09T11:30:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
       "title": "SHOPIAN",
       "guid": "7d4a258221ec127de6630d01911d951b",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -3828,19 +3841,6 @@
       "onset": "2026-12-04T11:28:00+5:30",
       "expires": "2026-12-04T14:28:00+5:30",
       "description": ",\n,\nDense to Very dense Fog at isolated places",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BATHINDA",
-      "guid": "21e901aec7b7d6932be083c8fea26de5",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-04T08:54:28+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Fri, 04 Dec 2026 08:54:28",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-04T08:25:00+5:30",
-      "expires": "2026-12-04T11:25:00+5:30",
-      "description": ",\nVery Dense Fog,",
       "category": "NOWCAST"
     }
   ],
