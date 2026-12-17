@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-17T16:05:24.222571+00:00",
+  "updated_at": "2026-12-17T20:35:32.545715+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
+    {
+      "title": "BAREILLY",
+      "guid": "f640427f685f355a95c3593e692736a2",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T22:20:52+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 22:20:52",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T22:00:00+5:30",
+      "expires": "2026-12-17T01:00:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
     {
       "title": "BAREILLY",
       "guid": "22a8f6b03acb08f73b397699157d7376",
@@ -1282,19 +1295,6 @@
     {
       "title": "BAGHPAT",
       "guid": "c94a6365efdd84145f47a97a780ace85",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BAHRAICH",
-      "guid": "7c5bf40a8528f54b90a5afc053eae68c",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -1309,6 +1309,19 @@
   "warning": [
     {
       "title": "BAREILLY",
+      "guid": "f640427f685f355a95c3593e692736a2",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T22:20:52+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 22:20:52",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T22:00:00+5:30",
+      "expires": "2026-12-17T01:00:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "BAREILLY",
       "guid": "22a8f6b03acb08f73b397699157d7376",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T20:03:26+5:30",
@@ -2584,19 +2597,6 @@
     {
       "title": "BAGHPAT",
       "guid": "c94a6365efdd84145f47a97a780ace85",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BAHRAICH",
-      "guid": "7c5bf40a8528f54b90a5afc053eae68c",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -2611,6 +2611,19 @@
   "rss": [
     {
       "title": "BAREILLY",
+      "guid": "f640427f685f355a95c3593e692736a2",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T22:20:52+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 22:20:52",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T22:00:00+5:30",
+      "expires": "2026-12-17T01:00:00+5:30",
+      "description": ",\n,\nDense Fog",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "BAREILLY",
       "guid": "22a8f6b03acb08f73b397699157d7376",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T20:03:26+5:30",
@@ -3886,19 +3899,6 @@
     {
       "title": "BAGHPAT",
       "guid": "c94a6365efdd84145f47a97a780ace85",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BAHRAICH",
-      "guid": "7c5bf40a8528f54b90a5afc053eae68c",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
