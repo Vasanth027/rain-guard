@@ -1,10 +1,23 @@
 {
-  "updated_at": "2026-12-17T09:31:13.179741+00:00",
+  "updated_at": "2026-12-17T16:05:24.222571+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
+    {
+      "title": "BAREILLY",
+      "guid": "22a8f6b03acb08f73b397699157d7376",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T20:03:26+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 20:03:26",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T20:00:00+5:30",
+      "expires": "2026-12-17T23:00:00+5:30",
+      "description": ",\n,\nVery Dense Fog",
+      "category": "NOWCAST"
+    },
     {
       "title": "AMROHA",
       "guid": "4669bd709e1e87ed192cabccc90319c1",
@@ -1282,19 +1295,6 @@
     {
       "title": "BAHRAICH",
       "guid": "7c5bf40a8528f54b90a5afc053eae68c",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BIJNOR",
-      "guid": "433c8f54ff7346c473af6e4890a5c4cc",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -1308,6 +1308,19 @@
   ],
   "warning": [
     {
+      "title": "BAREILLY",
+      "guid": "22a8f6b03acb08f73b397699157d7376",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T20:03:26+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 20:03:26",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T20:00:00+5:30",
+      "expires": "2026-12-17T23:00:00+5:30",
+      "description": ",\n,\nVery Dense Fog",
+      "category": "NOWCAST"
+    },
+    {
       "title": "AMROHA",
       "guid": "4669bd709e1e87ed192cabccc90319c1",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -2584,19 +2597,6 @@
     {
       "title": "BAHRAICH",
       "guid": "7c5bf40a8528f54b90a5afc053eae68c",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BIJNOR",
-      "guid": "433c8f54ff7346c473af6e4890a5c4cc",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -2610,6 +2610,19 @@
   ],
   "rss": [
     {
+      "title": "BAREILLY",
+      "guid": "22a8f6b03acb08f73b397699157d7376",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-17T20:03:26+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Thu, 17 Dec 2026 20:03:26",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-17T20:00:00+5:30",
+      "expires": "2026-12-17T23:00:00+5:30",
+      "description": ",\n,\nVery Dense Fog",
+      "category": "NOWCAST"
+    },
+    {
       "title": "AMROHA",
       "guid": "4669bd709e1e87ed192cabccc90319c1",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -3886,19 +3899,6 @@
     {
       "title": "BAHRAICH",
       "guid": "7c5bf40a8528f54b90a5afc053eae68c",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T06:05:04+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 06:05:04",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T06:00:00+5:30",
-      "expires": "2026-12-17T09:00:00+5:30",
-      "description": ",\n,\ndense fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "BIJNOR",
-      "guid": "433c8f54ff7346c473af6e4890a5c4cc",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T06:05:04+5:30",
       "sender": "nowcastnwfc@gmail.com",
