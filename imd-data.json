@@ -1,10 +1,36 @@
 {
-  "updated_at": "2026-12-18T04:56:23.048679+00:00",
+  "updated_at": "2026-12-18T11:07:12.020924+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": [
+    {
+      "title": "HARIDWAR",
+      "guid": "f0d59519d85e0ffe8e55ad285d94da62",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "UDHAM SINGH NAGAR",
+      "guid": "6615ce0be1c5091f4edf94f847f0d357",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
     {
       "title": "BAHRAICH",
       "guid": "0f2876dc58b046a3215efb598194e97f",
@@ -1269,32 +1295,6 @@
     {
       "title": "SAHARANPUR",
       "guid": "cdf51d96e5a3307308fad5633b87cea9",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SAMBHAL",
-      "guid": "22ef29953b27e775e22d2f74e796f57e",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SHAHJAHANPUR",
-      "guid": "95c8aa682f8cdbdd932c618ff44e83e1",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T10:34:32+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -1308,6 +1308,32 @@
   ],
   "warning": [
     {
+      "title": "HARIDWAR",
+      "guid": "f0d59519d85e0ffe8e55ad285d94da62",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "UDHAM SINGH NAGAR",
+      "guid": "6615ce0be1c5091f4edf94f847f0d357",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
+    {
       "title": "BAHRAICH",
       "guid": "0f2876dc58b046a3215efb598194e97f",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -2571,32 +2597,6 @@
     {
       "title": "SAHARANPUR",
       "guid": "cdf51d96e5a3307308fad5633b87cea9",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SAMBHAL",
-      "guid": "22ef29953b27e775e22d2f74e796f57e",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SHAHJAHANPUR",
-      "guid": "95c8aa682f8cdbdd932c618ff44e83e1",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T10:34:32+5:30",
       "sender": "nowcastnwfc@gmail.com",
@@ -2610,6 +2610,32 @@
   ],
   "rss": [
     {
+      "title": "HARIDWAR",
+      "guid": "f0d59519d85e0ffe8e55ad285d94da62",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
+    {
+      "title": "UDHAM SINGH NAGAR",
+      "guid": "6615ce0be1c5091f4edf94f847f0d357",
+      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
+      "sent": "2026-12-18T12:13:50+5:30",
+      "sender": "nowcastnwfc@gmail.com",
+      "pubdate": "Fri, 18 Dec 2026 12:13:50",
+      "sendername": "nowcastnwfc@gmail.com",
+      "onset": "2026-12-18T12:00:00+5:30",
+      "expires": "2026-12-18T15:00:00+5:30",
+      "description": ",\n,\nDense fog/ cold day condition is likely to occur at isolated places.",
+      "category": "NOWCAST"
+    },
+    {
       "title": "BAHRAICH",
       "guid": "0f2876dc58b046a3215efb598194e97f",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
@@ -3873,32 +3899,6 @@
     {
       "title": "SAHARANPUR",
       "guid": "cdf51d96e5a3307308fad5633b87cea9",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SAMBHAL",
-      "guid": "22ef29953b27e775e22d2f74e796f57e",
-      "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
-      "sent": "2026-12-17T10:34:32+5:30",
-      "sender": "nowcastnwfc@gmail.com",
-      "pubdate": "Thu, 17 Dec 2026 10:34:32",
-      "sendername": "nowcastnwfc@gmail.com",
-      "onset": "2026-12-17T10:30:00+5:30",
-      "expires": "2026-12-17T13:30:00+5:30",
-      "description": ",\n,\nDense to Very Dense Fog",
-      "category": "NOWCAST"
-    },
-    {
-      "title": "SHAHJAHANPUR",
-      "guid": "95c8aa682f8cdbdd932c618ff44e83e1",
       "link": "https://mausam.imd.gov.in/imd_latest/contents/districtwisewarnings.php",
       "sent": "2026-12-17T10:34:32+5:30",
       "sender": "nowcastnwfc@gmail.com",
