@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-19T00:33:44.735145+00:00",
+  "updated_at": "2026-12-19T05:46:05.311628+00:00",
   "source": "official IMD/RMC",
   "current": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "nowcast": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "warning": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "Expecting value: line 1 column 1 (char 0)"
   },
   "rss": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 500: Internal Server Error"
   },
   "status": {
     "current": "unavailable",
