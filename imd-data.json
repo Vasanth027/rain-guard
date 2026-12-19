@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-19T05:46:05.311628+00:00",
+  "updated_at": "2026-12-19T11:47:02.544922+00:00",
   "source": "official IMD/RMC",
   "current": {
     "error": "Expecting value: line 1 column 1 (char 0)"
@@ -10,13 +10,11 @@
   "warning": {
     "error": "Expecting value: line 1 column 1 (char 0)"
   },
-  "rss": {
-    "error": "HTTP Error 500: Internal Server Error"
-  },
+  "rss": [],
   "status": {
     "current": "unavailable",
     "nowcast": "unavailable",
     "warning": "unavailable",
-    "rss": "unavailable"
+    "rss": "ok"
   }
 }
