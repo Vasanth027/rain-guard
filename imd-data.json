@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T12:43:17.195690+00:00",
+  "updated_at": "2026-12-23T19:20:59.144885+00:00",
   "source": "official IMD/RMC",
   "current": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 401: Unauthorized"
   },
   "nowcast": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 401: Unauthorized"
   },
   "warning": {
-    "error": "The read operation timed out"
+    "error": "HTTP Error 401: Unauthorized"
   },
   "rss": {
     "error": "HTTP Error 500: Internal Server Error"
