@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-23T05:40:35.037250+00:00",
+  "updated_at": "2026-12-23T12:43:17.195690+00:00",
   "source": "official IMD/RMC",
   "current": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "The read operation timed out"
   },
   "nowcast": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "The read operation timed out"
   },
   "warning": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "The read operation timed out"
   },
   "rss": {
     "error": "HTTP Error 500: Internal Server Error"
