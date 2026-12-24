@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-24T12:50:02.735864+00:00",
+  "updated_at": "2026-12-24T19:27:58.478823+00:00",
   "source": "official IMD/RMC",
   "current": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "<urlopen error timed out>"
   },
   "nowcast": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "<urlopen error timed out>"
   },
   "warning": {
-    "error": "HTTP Error 401: Unauthorized"
+    "error": "<urlopen error timed out>"
   },
   "rss": {
-    "error": "HTTP Error 500: Internal Server Error"
+    "error": "<urlopen error timed out>"
   },
   "status": {
     "current": "unavailable",
