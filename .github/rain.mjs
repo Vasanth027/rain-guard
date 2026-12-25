@@ -29,7 +29,7 @@ async function main() {
   if (!topic) return console.log('Skipped. Configure NTFY_TOPIC first.')
   if (!/^[a-zA-Z0-9_-]{32,64}$/.test(topic)) throw Error('Use a random 32–64 character topic')
   const test = process.env.TEST_ONLY === 'true'
-  let message = 'RainGuard test · Android அறிவிப்பு சோதனை'
+  let message = 'SkyPulse test · Android அறிவிப்பு சோதனை'
   let next
   if (!test) {
     const r = await fetch(endpoint,{signal:AbortSignal.timeout(15000)})
@@ -46,7 +46,7 @@ async function main() {
   const response = await fetch('https://ntfy.sh/', {
     method:'POST', redirect:'error', signal:AbortSignal.timeout(15000),
     headers:{'Content-Type':'application/json'},
-    body:JSON.stringify({topic,title:'RainGuard | Kollakottai',message,tags:['umbrella']})
+    body:JSON.stringify({topic,title:'SkyPulse | Kollakottai',message,tags:['umbrella']})
   }).catch(()=>{ throw Error('Notification connection failed') })
   if (!response.ok) throw Error('Delivery failed with status '+response.status)
   if (!test) {

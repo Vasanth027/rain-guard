@@ -1,4 +1,4 @@
-/* RainGuard: browser-safe IMD/RMC layer. */
+/* SkyPulse: browser-safe IMD/RMC layer. */
 (function () {
   const esc = v => String(v ?? '').replace(/[&<>'"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]));
   const textFrom = (v, keys) => {

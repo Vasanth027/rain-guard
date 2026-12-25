@@ -1,4 +1,4 @@
-name: RainGuard CI
+name: SkyPulse CI
 
 on:
   push:
@@ -66,7 +66,7 @@ jobs:
             if curl --fail --silent http://127.0.0.1:8080/ >/tmp/rainguard-index.html; then break; fi
             sleep 1
           done
-          grep -q "RainGuard" /tmp/rainguard-index.html
+          grep -q "SkyPulse" /tmp/rainguard-index.html
           for asset in app-v2.js windy-ui-v5.js imd-live.js flow-overlay.js weather-tools-fix.js; do
             curl --fail --silent --show-error "http://127.0.0.1:8080/$asset" >/dev/null
           done

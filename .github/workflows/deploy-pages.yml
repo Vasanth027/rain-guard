@@ -1,4 +1,4 @@
-name: Deploy RainGuard to GitHub Pages
+name: Deploy SkyPulse to GitHub Pages
 
 on:
   push:

@@ -1,4 +1,4 @@
-name: RainGuard Android alerts
+name: SkyPulse Android alerts
 on:
   schedule:
     - cron: '7,22,37,52 * * * *'

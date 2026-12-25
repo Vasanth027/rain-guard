@@ -85,7 +85,7 @@ function checkRainAlerts(data, label) {
   if (hit >= 0) {
     const message = `Rain is likely in ${label} within the next ${hit} hour${hit > 1 ? 's' : ''}. Probability is ${rain[hit]}%.`;
     setStatus(`⚠️ ${message}`);
-    if ('Notification' in window && Notification.permission === 'granted') new Notification('🌧️ RainGuard Alert', { body: message });
+    if ('Notification' in window && Notification.permission === 'granted') new Notification('🌧️ SkyPulse Alert', { body: message });
   }
 }
 
