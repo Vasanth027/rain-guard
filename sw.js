@@ -1,4 +1,4 @@
-const CACHE = 'rainguard:' + self.registration.scope + ':v11';
+const CACHE = 'rainguard:' + self.registration.scope + ':v12';
 const ASSETS = ['./', './index.html', './styles.css', './weather-v2.css', './app-v2.js', './imd.css', './imd-live.js', './imd-data.json', './windy-ui.css', './windy-ui-fix.css', './windy-ui-v5.js', './flow-overlay.css', './flow-overlay.js', './india-forecast-label.js', './weather-tools-fix.css', './weather-tools-fix.js', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
