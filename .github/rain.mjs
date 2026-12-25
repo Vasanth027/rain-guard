@@ -1,7 +1,7 @@
 import { readFileSync, writeFileSync } from 'node:fs'
 import { pathToFileURL } from 'node:url'
 
-const endpoint = 'https://api.open-meteo.com/v1/forecast?latitude=12.465932&longitude=79.0691386&hourly=precipitation_probability,wind_gusts_10m,temperature_2m&forecast_days=2&timeformat=unixtime&timezone=Asia%2FKolkata'
+const endpoint = 'https://api.open-meteo.com/v1/forecast?latitude=12.47&longitude=79.07&hourly=precipitation_probability,wind_gusts_10m,temperature_2m&forecast_days=2&timeformat=unixtime&timezone=Asia%2FKolkata'
 const clock = t => new Date((t+19800)*1000).toISOString().slice(11,16)
 
 export function evaluate(hourly, now, last = {}) {
