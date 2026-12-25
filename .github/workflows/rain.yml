@@ -1,0 +1,43 @@
+name: RainGuard Android alerts
+on:
+  schedule:
+    - cron: '7,22,37,52 * * * *'
+  workflow_dispatch:
+    inputs:
+      test_only:
+        type: boolean
+        description: Send a test notification instead of checking the forecast
+        default: true
+permissions:
+  contents: read
+concurrency:
+  group: rainguard-android
+  cancel-in-progress: false
+jobs:
+  notify:
+    if: github.ref == 'refs/heads/main' && (github.event_name == 'workflow_dispatch' || vars.RAIN_ALERTS == 'true')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: node --test .github/rain.test.mjs
+      - uses: actions/cache/restore@v4
+        with:
+          path: alert-state.json
+          key: rain-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: rain-v1-
+      - id: alert
+        run: node .github/rain.mjs
+        env:
+          NTFY_TOPIC: ${{ secrets.NTFY_TOPIC }}
+          TEST_ONLY: ${{ inputs.test_only || false }}
+      - uses: actions/cache/save@v4
+        if: steps.alert.outputs.sent == 'true'
+        with:
+          path: alert-state.json
+          key: rain-v1-${{ github.run_id }}-${{ github.run_attempt }}

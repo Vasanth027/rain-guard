@@ -4,6 +4,21 @@ A responsive, weather-aware rain monitoring application for checking current con
 
 > **Portfolio project:** lightweight frontend application with PWA support, Docker packaging, GitHub Actions CI, precise browser GPS coordinates, Google Maps integration, animated forecast/wind visualization, and official India weather-source access.
 
+## Android rain alerts for Kollakottai
+
+**While browsing** select the alert bell, choose a threshold and tap **Enable tab alerts**. This checks the selected location over the next six hourly forecasts. Use **Mute tab alerts** to stop. Android Chrome needs HTTPS and notification permission.
+
+**With the website closed** the optional GitHub Actions job uses the fixed RNV Farm coordinates. Browser location and slider changes do not affect it.
+
+1. Install [ntfy on Android](https://docs.ntfy.sh/subscribe/phone/) and allow notifications. Subscribe on ntfy.sh to a random topic. Generate one locally with `node -p "require('node:crypto').randomBytes(24).toString('hex')"`. Keep it private. Anyone who knows a public ntfy topic can read or publish to it.
+2. In your repository, open **Settings → Secrets and variables → Actions**. Create the repository secret **NTFY_TOPIC** with exactly that topic. Never commit it or post it in a chat.
+3. In **Actions → RainGuard Android alerts → Run workflow**, choose main and leave the test checkbox on. Confirm receipt on the phone.
+4. Create the repository **variable** **RAIN_ALERTS** with value **true** to enable scheduled checks. Set it to **false** to stop.
+
+The job checks Open-Meteo every 15 minutes for the next two hourly readings. It sends Tamil push notifications for rain probability ≥70%, gusts ≥40 km/h or temperature ≥40°C. A two-hour cooldown per condition uses the Actions cache and can reset if evicted. Scheduled jobs can run late. These forecasts are separate from official IMD warnings. No carrier SMS is sent.
+
+Run `node --test .github/rain.test.mjs` to check the alert rules without sending messages.
+
 ## ✨ Features
 
 ### 🌦️ Weather & Rain Monitoring
@@ -192,9 +207,7 @@ rain-guard/
 - Saved locations
 - Multi-stop route planning
 - More granular alert scheduling
-- Push notification service
 - Automated deployment to a cloud platform
-- Optional backend for scheduled server-side alerts
 - Prometheus/Grafana observability for a backend service
 - More official Indian weather-model integrations
 

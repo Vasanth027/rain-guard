@@ -1,4 +1,4 @@
-const CACHE = 'rainguard-v10';
+const CACHE = 'rainguard:' + self.registration.scope + ':v11';
 const ASSETS = ['./', './index.html', './styles.css', './weather-v2.css', './app-v2.js', './imd.css', './imd-live.js', './imd-data.json', './windy-ui.css', './windy-ui-fix.css', './windy-ui-v5.js', './flow-overlay.css', './flow-overlay.js', './india-forecast-label.js', './weather-tools-fix.css', './weather-tools-fix.js', './manifest.webmanifest', './icon.svg'];
 
 self.addEventListener('install', (event) => {
@@ -15,7 +15,7 @@ self.addEventListener('activate', (event) => {
 
 self.addEventListener('fetch', (event) => {
   const request = event.request;
-  if (new URL(request.url).origin === self.location.origin) {
+  if (request.method === 'GET' && request.url.startsWith(self.registration.scope) && ASSETS.some(file => new URL(file, self.registration.scope).pathname === new URL(request.url).pathname)) {
     event.respondWith(
       fetch(request).then((response) => {
         if (response.ok && request.method === 'GET') {
@@ -24,7 +24,7 @@ self.addEventListener('fetch', (event) => {
         }
         return response;
       }).catch(async () => {
-        const cached = await caches.match(request);
+        const cached = await (await caches.open(CACHE)).match(request, { ignoreSearch: true });
         if (cached) return cached;
         throw new Error('RainGuard asset is not cached for offline use.');
       })
